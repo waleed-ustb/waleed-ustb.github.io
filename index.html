@@ -51,15 +51,22 @@ nav a:hover {
 }
 
 .hero {
-    min-height: 85vh;
+    min-height: 90vh;
     display: flex;
     align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 80px 10%;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 80px 8%;
+
     background:
-    radial-gradient(circle at top right, #263b75, transparent 40%),
-    radial-gradient(circle at bottom left, #31245f, transparent 40%);
+    linear-gradient(90deg,
+    rgba(3, 12, 35, 0.15),
+    rgba(3, 12, 35, 0.05)),
+    url('waleed-portfolio.webp');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .hero h1 {
